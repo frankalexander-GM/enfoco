@@ -1,4 +1,4 @@
-/* EnFoco — Service Worker: caché offline + acciones de notificación */
+
 const CACHE = 'enfoco-v1';
 const ASSETS = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png'];
 
@@ -48,7 +48,7 @@ self.addEventListener('notificationclick', e => {
       }
     })());
   } else {
-    // 'start' o clic simple en la notificación
+
     e.waitUntil((async () => {
       const cs = await allClients();
       if (cs.length) {
